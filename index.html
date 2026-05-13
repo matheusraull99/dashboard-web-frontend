@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Painel de Controle</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Painel de Controle</h1>
+    <span id="clock"></span>
+  </header>
+
+  <div class="container">
+    <div id="cards" class="cards"></div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h2>Receita vs Meta (Mensal)</h2>
+        <canvas id="lineChart" height="260"></canvas>
+      </div>
+      <div class="panel">
+        <h2>Receita por Categoria</h2>
+        <canvas id="doughnutChart" height="260"></canvas>
+      </div>
+    </div>
+
+    <div class="panel" id="tabela">
+      <h2>Tarefas em Andamento</h2>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
