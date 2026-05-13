@@ -2,6 +2,32 @@
 
 Painel de controle responsivo com HTML, CSS e JavaScript puro. Sem dependências de build — basta abrir no browser.
 
+## Estrutura de componentes
+
+```mermaid
+graph TD
+    HTML["index.html"]
+    CSS["style.css\nTema escuro + layout"]
+    JS["app.js\nLógica + dados mock"]
+    CJS["Chart.js 4\nCDN"]
+
+    HTML --> CSS
+    HTML --> JS
+    HTML --> CJS
+
+    JS --> C1["renderCards()\nKPIs e métricas"]
+    JS --> C2["renderLineChart()\nReceita vs Meta"]
+    JS --> C3["renderDoughnutChart()\nCategorias"]
+    JS --> C4["renderTable()\nTabela de tarefas"]
+    JS --> C5["updateClock()\nRelógio em tempo real"]
+
+    C2 --> CJS
+    C3 --> CJS
+
+    style HTML fill:#6366f1,color:#fff
+    style CJS fill:#f59e0b,color:#000
+```
+
 ## Tecnologias
 
 - HTML5 semântico
